@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # RAG
 
 ## Linked from the brief
+- 2026-11-29 · [[OpenAI is reportedly building 'Athena', a semantic layer of business-metric definitions so]]
+- 2026-11-29 · [[BigQuery cross-cloud connections are GA query S3, Azure Blob and Salesforce Data 360 data]]
+- 2026-11-29 · [[813 synthetic question-passage pairs lift bge-base on HIPAA regulation retrieval from 0.83]]
 - 2026-11-28 · [[MINE a training-free relevance filter for RAG keeps prompt-injection success at 4.76% agai]]
 - 2026-11-28 · [[Foundry IQ (formerly Azure AI Search) permission-aware retrieval is GA, trimming results t]]
 - 2026-11-27 · [[NVIDIA opens the data and fine-tuning recipe behind Nemotron 3.5 Parse GRPO cuts looping p]]

@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Coding agents
 
 ## Linked from the brief
+- 2026-11-29 · [[One Trainium2 box serves a 320B MoE to 32 coding agents at $0.021 per request with hand-wr]]
+- 2026-11-29 · [[About 1 in 4 agent recoveries after a half-finished code block leaves real damage, and rep]]
 - 2026-11-28 · [[Delegent handing Claude Code subagent work to a local 27B model cuts frontier cost by 67%]]
 - 2026-11-28 · [[Convex's official Claude Code plugin skills post users' app ideas to a remote host and tel]]
 - 2026-11-28 · [[Anthropic ports its Messages API from Python to Rust with Claude agents and shadow traffic]]
@@ -126,4 +128,4 @@ Tags: #concept #daily-knowledge
 - 2026-10-24 · [[Kimi K3.1 Pro 3T-class open-weight model, weights by 4 Nov]]
 - 2026-10-24 · [[IQuest-Q1 open 320B-A15B MoE built for agentic CLI work]]
 - 2026-10-23 · [[Recursive Flint-40B-A2.5B open-weight coding MoE]]
-- 2026-10-23 · [[Anthropic Claude formally verifies 123 open-source libraries]]
+- 2026-10-23 · [[Anthropic Claude formally verifies no-crash for 239 OSS-Fuzz targets (Rocq, RISC-V binarie]]

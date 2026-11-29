@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-11-29 · [[SchemaCaps 412 of 580 'backward-compatible' MCP tool updates widen what a tool accepts, an]]
+- 2026-11-29 · [[Foundry Agent Service can route every MCP tool call through the client's own AI Gateway or]]
+- 2026-11-29 · [[CAPTA a website can tell which LLM runs a visiting agent from 10 fake CAPTCHA questions, w]]
+- 2026-11-29 · [[AWS IAM carries the originating user's identity through SAMLOIDC federation and Roles Anyw]]
 - 2026-11-28 · [[Upgrading to transformers 5 silently weakens prompt-injection guards Llama Prompt Guard 2]]
 - 2026-11-28 · [[Tool-call smuggling a guard approves one JSON tool call while the executor runs another; 1]]
 - 2026-11-28 · [[MINE a training-free relevance filter for RAG keeps prompt-injection success at 4.76% agai]]

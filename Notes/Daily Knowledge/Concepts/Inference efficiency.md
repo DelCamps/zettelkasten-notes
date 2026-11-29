@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Inference efficiency
 
 ## Linked from the brief
+- 2026-11-29 · [[SemiAnalysis benchmarks Trainium3 at about 30% of GB300's cost of ownership it reaches a 7]]
+- 2026-11-29 · [[Partial Routing profiling past runs tells a lead agent which subtasks to hand to a cheap w]]
+- 2026-11-29 · [[One Trainium2 box serves a 320B MoE to 32 coding agents at $0.021 per request with hand-wr]]
 - 2026-11-27 · [[Layby predicting when an idle agent session returns halves time-to-first-token on a 320B M]]
 - 2026-11-26 · [[Letting the model compact its own context (NVIDIA's NOOA harness) GPT-6.1 Sol goes from 21]]
 - 2026-11-26 · [[Hugging Face let a coding agent tune Inkling 2 Mini serving on one RTX PRO 6000 single-use]]

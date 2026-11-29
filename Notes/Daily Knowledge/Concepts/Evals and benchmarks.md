@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-11-29 · [[SemiAnalysis benchmarks Trainium3 at about 30% of GB300's cost of ownership it reaches a 7]]
+- 2026-11-29 · [[Same runs, different gaps changing how an LLM judge is asked shrinks one web agent's lead]]
+- 2026-11-29 · [[Foundry turns recurring production agent failures found by Insights into tested fix candid]]
+- 2026-11-29 · [[About 1 in 4 agent recoveries after a half-finished code block leaves real damage, and rep]]
+- 2026-11-29 · [[813 synthetic question-passage pairs lift bge-base on HIPAA regulation retrieval from 0.83]]
 - 2026-11-28 · [[Upgrading to transformers 5 silently weakens prompt-injection guards Llama Prompt Guard 2]]
 - 2026-11-28 · [[Automatic context engineering (GEPA, ACE, TF-GRPO) does not reliably beat chain-of-thought]]
 - 2026-11-28 · [[A 9-line tail anchor keeps a system persona alive in long skill files full passes rise fro]]

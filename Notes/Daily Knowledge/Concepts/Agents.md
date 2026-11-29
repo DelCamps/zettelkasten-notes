@@ -4,6 +4,14 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-11-29 · [[SchemaCaps 412 of 580 'backward-compatible' MCP tool updates widen what a tool accepts, an]]
+- 2026-11-29 · [[Same runs, different gaps changing how an LLM judge is asked shrinks one web agent's lead]]
+- 2026-11-29 · [[Partial Routing profiling past runs tells a lead agent which subtasks to hand to a cheap w]]
+- 2026-11-29 · [[OpenAI is reportedly building 'Athena', a semantic layer of business-metric definitions so]]
+- 2026-11-29 · [[Foundry turns recurring production agent failures found by Insights into tested fix candid]]
+- 2026-11-29 · [[Foundry Agent Service can route every MCP tool call through the client's own AI Gateway or]]
+- 2026-11-29 · [[CAPTA a website can tell which LLM runs a visiting agent from 10 fake CAPTCHA questions, w]]
+- 2026-11-29 · [[About 1 in 4 agent recoveries after a half-finished code block leaves real damage, and rep]]
 - 2026-11-28 · [[Tool-call smuggling a guard approves one JSON tool call while the executor runs another; 1]]
 - 2026-11-28 · [[ContextLure prompt injections that cite the user's own earlier chat reach 87.3% attack suc]]
 - 2026-11-28 · [[Automatic context engineering (GEPA, ACE, TF-GRPO) does not reliably beat chain-of-thought]]

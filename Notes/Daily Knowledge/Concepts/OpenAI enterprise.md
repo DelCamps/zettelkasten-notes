@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # OpenAI enterprise
 
 ## Linked from the brief
+- 2026-11-29 · [[OpenAI is reportedly building 'Athena', a semantic layer of business-metric definitions so]]
 - 2026-11-27 · [[OpenAI fixes a GPT-6.2 metering error Astra users now hit ChatGPT and Codex limits about 4]]
 - 2026-11-26 · [[OpenAI adds healthcare model configurations to the Responses API GPT-6.2 Astra and Sol wit]]
 - 2026-11-26 · [[Codex CLI 0.172.0 lets app-server clients choose Amazon Bedrock Runtime, sets per-tool app]]
