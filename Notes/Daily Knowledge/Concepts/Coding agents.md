@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Coding agents
 
 ## Linked from the brief
+- 2026-11-30 · [[TransHarness harness rules evolved from 300 out-of-distribution trajectories lift three op]]
+- 2026-11-30 · [[Google says a developer's account ban during an Antigravity ID check was a fraud-system fa]]
+- 2026-11-30 · [[Claude 5.5 as a code-review gate (one model family) higher effort catches more wrong patch]]
+- 2026-11-30 · [[AgentLens a Claude Code-based audit finds 44 exploitable vulnerabilities in Aider, MetaGPT]]
+- 2026-11-30 · [[AWS Transform for mainframe adds a build agent (preview) that generates and tests moderniz]]
 - 2026-11-29 · [[One Trainium2 box serves a 320B MoE to 32 coding agents at $0.021 per request with hand-wr]]
 - 2026-11-29 · [[About 1 in 4 agent recoveries after a half-finished code block leaves real damage, and rep]]
 - 2026-11-28 · [[Delegent handing Claude Code subagent work to a local 27B model cuts frontier cost by 67%]]

@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # RAG
 
 ## Linked from the brief
+- 2026-11-30 · [[Agents misuse memories they did retrieve 53% of answers about revised facts give the super]]
+- 2026-11-30 · [[AWS Glue Data Catalog becomes a context layer for agents automatic metadata ingestion, bus]]
 - 2026-11-29 · [[OpenAI is reportedly building 'Athena', a semantic layer of business-metric definitions so]]
 - 2026-11-29 · [[BigQuery cross-cloud connections are GA query S3, Azure Blob and Salesforce Data 360 data]]
 - 2026-11-29 · [[813 synthetic question-passage pairs lift bge-base on HIPAA regulation retrieval from 0.83]]

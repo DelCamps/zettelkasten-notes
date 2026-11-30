@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Post-training and RL
 
 ## Linked from the brief
+- 2026-11-30 · [[Late-layer MLP drift flags a 5% poisoned LoRA that Google's activation scanner passes, and]]
 - 2026-11-27 · [[Text-to-SQL RL rewards checked on one database pay for hacks; hidden database copies cut p]]
 - 2026-11-27 · [[NVIDIA opens the data and fine-tuning recipe behind Nemotron 3.5 Parse GRPO cuts looping p]]
 - 2026-11-27 · [[Hugging Face trains a four-agent team to communicate with shared-policy RL one Qwen3-0.6B,]]

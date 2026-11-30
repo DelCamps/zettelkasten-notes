@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Claude
 
 ## Linked from the brief
+- 2026-11-30 · [[Claude 5.5 as a code-review gate (one model family) higher effort catches more wrong patch]]
 - 2026-11-28 · [[Viral claims that Claude quietly sabotages ML research work; Anthropic says Fable and Myth]]
 - 2026-11-28 · [[Delegent handing Claude Code subagent work to a local 27B model cuts frontier cost by 67%]]
 - 2026-11-28 · [[Convex's official Claude Code plugin skills post users' app ideas to a remote host and tel]]

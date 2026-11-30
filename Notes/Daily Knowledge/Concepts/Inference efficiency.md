@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Inference efficiency
 
 ## Linked from the brief
+- 2026-11-30 · [[Passing a KV cache between models through a learned mapper breaks safety Meta-SecAlign-8B]]
+- 2026-11-30 · [[A 200-question eval hid a real 4-bit quantization loss that the full 1,034-question Spider]]
 - 2026-11-29 · [[SemiAnalysis benchmarks Trainium3 at about 30% of GB300's cost of ownership it reaches a 7]]
 - 2026-11-29 · [[Partial Routing profiling past runs tells a lead agent which subtasks to hand to a cheap w]]
 - 2026-11-29 · [[One Trainium2 box serves a 320B MoE to 32 coding agents at $0.021 per request with hand-wr]]

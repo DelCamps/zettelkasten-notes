@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-11-30 · [[TransHarness harness rules evolved from 300 out-of-distribution trajectories lift three op]]
+- 2026-11-30 · [[Amazon WorkSpaces agentic capabilities (preview) every employee's cloud desktop gets a rol]]
+- 2026-11-30 · [[AWS IAM Credential Broker (public preview) agents get short-lived OAuth tokens for Snowfla]]
+- 2026-11-30 · [[AWS Glue Data Catalog becomes a context layer for agents automatic metadata ingestion, bus]]
 - 2026-11-29 · [[SchemaCaps 412 of 580 'backward-compatible' MCP tool updates widen what a tool accepts, an]]
 - 2026-11-29 · [[Same runs, different gaps changing how an LLM judge is asked shrinks one web agent's lead]]
 - 2026-11-29 · [[Partial Routing profiling past runs tells a lead agent which subtasks to hand to a cheap w]]

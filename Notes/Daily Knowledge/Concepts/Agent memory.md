@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Agent memory
 
 ## Linked from the brief
+- 2026-11-30 · [[Agents misuse memories they did retrieve 53% of answers about revised facts give the super]]
 - 2026-11-29 · [[kniv v8 a fact-verifier pass on small encoder extractors lifts agent-memory precision by u]]
 - 2026-11-28 · [[Amazon Neptune Graph Sessions (GA) per-agent graphs that scale to zero after 15 minutes id]]
 - 2026-11-26 · [[Letting the model compact its own context (NVIDIA's NOOA harness) GPT-6.1 Sol goes from 21]]

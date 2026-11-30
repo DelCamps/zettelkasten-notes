@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-11-30 · [[TransHarness harness rules evolved from 300 out-of-distribution trajectories lift three op]]
+- 2026-11-30 · [[Claude 5.5 as a code-review gate (one model family) higher effort catches more wrong patch]]
+- 2026-11-30 · [[A 200-question eval hid a real 4-bit quantization loss that the full 1,034-question Spider]]
 - 2026-11-29 · [[SemiAnalysis benchmarks Trainium3 at about 30% of GB300's cost of ownership it reaches a 7]]
 - 2026-11-29 · [[Same runs, different gaps changing how an LLM judge is asked shrinks one web agent's lead]]
 - 2026-11-29 · [[Foundry turns recurring production agent failures found by Insights into tested fix candid]]

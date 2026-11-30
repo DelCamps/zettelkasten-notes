@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # AWS
 
 ## Linked from the brief
+- 2026-11-30 · [[Amazon WorkSpaces agentic capabilities (preview) every employee's cloud desktop gets a rol]]
+- 2026-11-30 · [[AWS Transform for mainframe adds a build agent (preview) that generates and tests moderniz]]
+- 2026-11-30 · [[AWS IAM Credential Broker (public preview) agents get short-lived OAuth tokens for Snowfla]]
+- 2026-11-30 · [[AWS Glue Data Catalog becomes a context layer for agents automatic metadata ingestion, bus]]
 - 2026-11-29 · [[SemiAnalysis benchmarks Trainium3 at about 30% of GB300's cost of ownership it reaches a 7]]
 - 2026-11-29 · [[AWS IAM carries the originating user's identity through SAMLOIDC federation and Roles Anyw]]
 - 2026-11-28 · [[Amazon Neptune Graph Sessions (GA) per-agent graphs that scale to zero after 15 minutes id]]

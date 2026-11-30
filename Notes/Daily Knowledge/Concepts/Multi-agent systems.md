@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Multi-agent systems
 
 ## Linked from the brief
+- 2026-11-30 · [[Passing a KV cache between models through a learned mapper breaks safety Meta-SecAlign-8B]]
 - 2026-11-29 · [[Partial Routing profiling past runs tells a lead agent which subtasks to hand to a cheap w]]
 - 2026-11-28 · [[Delegent handing Claude Code subagent work to a local 27B model cuts frontier cost by 67%]]
 - 2026-11-28 · [[Anthropic ports its Messages API from Python to Rust with Claude agents and shadow traffic]]

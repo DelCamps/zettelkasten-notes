@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-11-30 · [[Passing a KV cache between models through a learned mapper breaks safety Meta-SecAlign-8B]]
+- 2026-11-30 · [[One poisoned episode makes a self-evolving prompt-injection defense learn an over-broad ru]]
+- 2026-11-30 · [[AgentLens a Claude Code-based audit finds 44 exploitable vulnerabilities in Aider, MetaGPT]]
+- 2026-11-30 · [[AWS IAM Credential Broker (public preview) agents get short-lived OAuth tokens for Snowfla]]
 - 2026-11-29 · [[SchemaCaps 412 of 580 'backward-compatible' MCP tool updates widen what a tool accepts, an]]
 - 2026-11-29 · [[Foundry Agent Service can route every MCP tool call through the client's own AI Gateway or]]
 - 2026-11-29 · [[CAPTA a website can tell which LLM runs a visiting agent from 10 fake CAPTCHA questions, w]]
