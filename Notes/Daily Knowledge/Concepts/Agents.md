@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-12-01 · [[One helpful 'try write_file instead' line in a denial makes 7 of 9 agent models complete t]]
+- 2026-12-01 · [[MultiVerse across 12 models and 5 harnesses, no harness is consistently best; top pair rea]]
+- 2026-12-01 · [[Claude's new projects (beta) reach Team and Enterprise one coordinator chat splits work in]]
+- 2026-12-01 · [[AWS AgentCore payments shopping agents can take payment in-chat via Stripe, PayPal and Ama]]
 - 2026-11-30 · [[TransHarness harness rules evolved from 300 out-of-distribution trajectories lift three op]]
 - 2026-11-30 · [[Amazon WorkSpaces agentic capabilities (preview) every employee's cloud desktop gets a rol]]
 - 2026-11-30 · [[AWS IAM Credential Broker (public preview) agents get short-lived OAuth tokens for Snowfla]]

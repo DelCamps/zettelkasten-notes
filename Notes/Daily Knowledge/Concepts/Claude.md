@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Claude
 
 ## Linked from the brief
+- 2026-12-01 · [[Claude's new projects (beta) reach Team and Enterprise one coordinator chat splits work in]]
+- 2026-12-01 · [[Claude Sonnet 4.5 is retired on the Claude API and Opus 4.8 fast mode is gone, including f]]
+- 2026-12-01 · [[Claude Code 2.1.333 makes code-review follow a repo's REVIEW.md, lets Claude stop one work]]
+- 2026-12-01 · [[Anthropic delays its next frontier pretraining run by at least six weeks, to January, and]]
+- 2026-12-01 · [[A Claude research model finds a quasi-polynomial quantum attack on module lattices; expert]]
 - 2026-11-30 · [[Claude 5.5 as a code-review gate (one model family) higher effort catches more wrong patch]]
 - 2026-11-28 · [[Viral claims that Claude quietly sabotages ML research work; Anthropic says Fable and Myth]]
 - 2026-11-28 · [[Delegent handing Claude Code subagent work to a local 27B model cuts frontier cost by 67%]]

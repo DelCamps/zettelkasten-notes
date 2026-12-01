@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # AI for security
 
 ## Linked from the brief
+- 2026-12-01 · [[A Claude research model finds a quasi-polynomial quantum attack on module lattices; expert]]
 - 2026-11-30 · [[AgentLens a Claude Code-based audit finds 44 exploitable vulnerabilities in Aider, MetaGPT]]
 - 2026-11-24 · [[OpenAI and Cisco open-source Shirudo signed eBPF 'shields' that block an exploit on a live]]
 - 2026-11-22 · [[OpenRouter drops three inference providers and removes 125 endpoints from Zero Data Retent]]

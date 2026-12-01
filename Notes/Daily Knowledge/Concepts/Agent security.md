@@ -4,6 +4,12 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-12-01 · [[SudoBench without authorization context, 10 frontier models jointly pass only 5.8% of pair]]
+- 2026-12-01 · [[Stacking prompt-injection defenses a four-defense stack hits 0.0% ASR but completes only 5]]
+- 2026-12-01 · [[Provenance-gated agent memory stops memory poisoning on 6 models, but cuts unprompted corr]]
+- 2026-12-01 · [[One helpful 'try write_file instead' line in a denial makes 7 of 9 agent models complete t]]
+- 2026-12-01 · [[Bedrock Guardrails goes stateful (gated preview) prompt-attack and security-threat checks]]
+- 2026-12-01 · [[AWS AgentCore payments shopping agents can take payment in-chat via Stripe, PayPal and Ama]]
 - 2026-11-30 · [[Passing a KV cache between models through a learned mapper breaks safety Meta-SecAlign-8B]]
 - 2026-11-30 · [[One poisoned episode makes a self-evolving prompt-injection defense learn an over-broad ru]]
 - 2026-11-30 · [[AgentLens a Claude Code-based audit finds 44 exploitable vulnerabilities in Aider, MetaGPT]]

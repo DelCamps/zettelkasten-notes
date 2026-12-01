@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-12-01 · [[Swapping GPT-6.1 Sol for GPT-6.2 Sol in one trading agent cut buy decisions from 20.3% to]]
+- 2026-12-01 · [[SudoBench without authorization context, 10 frontier models jointly pass only 5.8% of pair]]
+- 2026-12-01 · [[Stacking prompt-injection defenses a four-defense stack hits 0.0% ASR but completes only 5]]
+- 2026-12-01 · [[MultiVerse across 12 models and 5 harnesses, no harness is consistently best; top pair rea]]
+- 2026-12-01 · [[Harness Tax swapping the harness drops Kimi K3 from 87.66% to 32.72% on OSWorld tasks whil]]
 - 2026-11-30 · [[TransHarness harness rules evolved from 300 out-of-distribution trajectories lift three op]]
 - 2026-11-30 · [[Claude 5.5 as a code-review gate (one model family) higher effort catches more wrong patch]]
 - 2026-11-30 · [[A 200-question eval hid a real 4-bit quantization loss that the full 1,034-question Spider]]

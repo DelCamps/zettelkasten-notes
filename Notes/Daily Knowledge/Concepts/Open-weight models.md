@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Open-weight models
 
 ## Linked from the brief
+- 2026-12-01 · [[IBM Granite Embedding Vision R2 OCR-free page retrieval at 35.3 pagess, fastest against 20]]
 - 2026-11-30 · [[Late-layer MLP drift flags a 5% poisoned LoRA that Google's activation scanner passes, and]]
 - 2026-11-30 · [[A 200-question eval hid a real 4-bit quantization loss that the full 1,034-question Spider]]
 - 2026-11-29 · [[One Trainium2 box serves a 320B MoE to 32 coding agents at $0.021 per request with hand-wr]]

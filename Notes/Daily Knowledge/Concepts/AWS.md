@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # AWS
 
 ## Linked from the brief
+- 2026-12-01 · [[Bedrock Guardrails goes stateful (gated preview) prompt-attack and security-threat checks]]
+- 2026-12-01 · [[AWS Quick can now start and steer Kiro coding sessions, and each $20-a-month Kiro seat add]]
+- 2026-12-01 · [[AWS AgentCore payments shopping agents can take payment in-chat via Stripe, PayPal and Ama]]
 - 2026-11-30 · [[Amazon WorkSpaces agentic capabilities (preview) every employee's cloud desktop gets a rol]]
 - 2026-11-30 · [[AWS Transform for mainframe adds a build agent (preview) that generates and tests moderniz]]
 - 2026-11-30 · [[AWS IAM Credential Broker (public preview) agents get short-lived OAuth tokens for Snowfla]]

@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Computer-use agents
 
 ## Linked from the brief
+- 2026-12-01 · [[Harness Tax swapping the harness drops Kimi K3 from 87.66% to 32.72% on OSWorld tasks whil]]
 - 2026-11-30 · [[Amazon WorkSpaces agentic capabilities (preview) every employee's cloud desktop gets a rol]]
 - 2026-11-27 · [[OS-Omni on 300 long computer-use tasks across six platforms, Claude Opus 5.5 leads at 68.5]]
 - 2026-11-22 · [[Claude computer use reaches Team and Enterprise plans in beta, off by default, with role l]]

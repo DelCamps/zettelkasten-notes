@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Coding agents
 
 ## Linked from the brief
+- 2026-12-01 · [[GitHub Copilot for JetBrains adds scheduled automations (preview) and Microsoft Foundry an]]
+- 2026-12-01 · [[Claude Code 2.1.333 makes code-review follow a repo's REVIEW.md, lets Claude stop one work]]
+- 2026-12-01 · [[AWS Quick can now start and steer Kiro coding sessions, and each $20-a-month Kiro seat add]]
 - 2026-11-30 · [[TransHarness harness rules evolved from 300 out-of-distribution trajectories lift three op]]
 - 2026-11-30 · [[Google says a developer's account ban during an Antigravity ID check was a fraud-system fa]]
 - 2026-11-30 · [[Claude 5.5 as a code-review gate (one model family) higher effort catches more wrong patch]]

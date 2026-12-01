@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # AI for science and math
 
 ## Linked from the brief
+- 2026-12-01 · [[A Claude research model finds a quasi-polynomial quantum attack on module lattices; expert]]
 - 2026-11-26 · [[OpenAI's AI-generated preprint claims the matrix multiplication exponent is exactly 94, a]]
 - 2026-11-26 · [[OpenAI GPT-6.2 designs protein binders with reasoning and code alone; 35 of 322 lab-tested]]
 - 2026-11-24 · [[Google DeepMind teams of Gemini 4 agents, checked by the Lean prover, cut the cost of know]]

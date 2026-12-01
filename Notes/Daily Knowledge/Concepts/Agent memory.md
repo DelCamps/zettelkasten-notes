@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Agent memory
 
 ## Linked from the brief
+- 2026-12-01 · [[Provenance-gated agent memory stops memory poisoning on 6 models, but cuts unprompted corr]]
 - 2026-11-30 · [[Agents misuse memories they did retrieve 53% of answers about revised facts give the super]]
 - 2026-11-29 · [[kniv v8 a fact-verifier pass on small encoder extractors lifts agent-memory precision by u]]
 - 2026-11-28 · [[Amazon Neptune Graph Sessions (GA) per-agent graphs that scale to zero after 15 minutes id]]
