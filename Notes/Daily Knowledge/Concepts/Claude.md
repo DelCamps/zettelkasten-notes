@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Claude
 
 ## Linked from the brief
+- 2026-12-02 · [[Claude Managed Agents for Amazon Bedrock (preview) Anthropic's agent service, run by AWS,]]
+- 2026-12-02 · [[Claude Code 2.1.334 adds folder-level REVIEW.md for code-review, model search in model and]]
+- 2026-12-02 · [[Auto-mode permission checkers in Claude Code, Codex and Qwen Code approve 54-93% of out-of]]
 - 2026-12-01 · [[Claude's new projects (beta) reach Team and Enterprise one coordinator chat splits work in]]
 - 2026-12-01 · [[Claude Sonnet 4.5 is retired on the Claude API and Opus 4.8 fast mode is gone, including f]]
 - 2026-12-01 · [[Claude Code 2.1.333 makes code-review follow a repo's REVIEW.md, lets Claude stop one work]]

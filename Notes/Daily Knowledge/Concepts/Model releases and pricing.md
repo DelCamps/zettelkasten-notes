@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Model releases and pricing
 
 ## Linked from the brief
+- 2026-12-02 · [[Gemini 4 Carbon and Argon introductory pricing has ended (now $4$20 per million tokens), a]]
+- 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
 - 2026-12-01 · [[Claude Sonnet 4.5 is retired on the Claude API and Opus 4.8 fast mode is gone, including f]]
 - 2026-11-27 · [[OpenAI fixes a GPT-6.2 metering error Astra users now hit ChatGPT and Codex limits about 4]]
 - 2026-11-26 · [[OpenAI adds healthcare model configurations to the Responses API GPT-6.2 Astra and Sol wit]]

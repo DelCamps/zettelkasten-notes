@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Open-weight models
 
 ## Linked from the brief
+- 2026-12-02 · [[DR Tulu 2 a 4B open deep-research agent trained only in simulated search averages 49.3, cl]]
+- 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
 - 2026-12-01 · [[IBM Granite Embedding Vision R2 OCR-free page retrieval at 35.3 pagess, fastest against 20]]
 - 2026-11-30 · [[Late-layer MLP drift flags a 5% poisoned LoRA that Google's activation scanner passes, and]]
 - 2026-11-30 · [[A 200-question eval hid a real 4-bit quantization loss that the full 1,034-question Spider]]

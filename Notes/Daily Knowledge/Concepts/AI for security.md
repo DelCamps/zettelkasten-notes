@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # AI for security
 
 ## Linked from the brief
+- 2026-12-02 · [[UK AISI GPT-6.2 Astra breaks into its hardest simulated corporate network in all 12 runs,]]
 - 2026-12-01 · [[A Claude research model finds a quasi-polynomial quantum attack on module lattices; expert]]
 - 2026-11-30 · [[AgentLens a Claude Code-based audit finds 44 exploitable vulnerabilities in Aider, MetaGPT]]
 - 2026-11-24 · [[OpenAI and Cisco open-source Shirudo signed eBPF 'shields' that block an exploit on a live]]

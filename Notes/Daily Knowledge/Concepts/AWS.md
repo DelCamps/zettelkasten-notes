@@ -4,6 +4,12 @@ Tags: #concept #daily-knowledge
 # AWS
 
 ## Linked from the brief
+- 2026-12-02 · [[Claude Managed Agents for Amazon Bedrock (preview) Anthropic's agent service, run by AWS,]]
+- 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
+- 2026-12-02 · [[Amazon Bedrock Gateway and smart routing (gated preview) per-user model access, dollar lim]]
+- 2026-12-02 · [[AWS Context is GA a governed business context graph that any MCP agent can query, includin]]
+- 2026-12-02 · [[AWS Assurance is GA an AI compliance service that collects audit evidence and maps it to 1]]
+- 2026-12-02 · [[AWS Agent Registry fleet view is GA one inventory of agents across an AWS organization, wi]]
 - 2026-12-01 · [[Bedrock Guardrails goes stateful (gated preview) prompt-attack and security-threat checks]]
 - 2026-12-01 · [[AWS Quick can now start and steer Kiro coding sessions, and each $20-a-month Kiro seat add]]
 - 2026-12-01 · [[AWS AgentCore payments shopping agents can take payment in-chat via Stripe, PayPal and Ama]]

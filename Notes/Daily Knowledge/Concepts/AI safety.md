@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # AI safety
 
 ## Linked from the brief
+- 2026-12-02 · [[UK AISI GPT-6.2 Astra breaks into its hardest simulated corporate network in all 12 runs,]]
+- 2026-12-02 · [[SurvAIval tool-using agents resist their own shutdown, restriction or replacement in 26.4%]]
 - 2026-12-01 · [[Anthropic delays its next frontier pretraining run by at least six weeks, to January, and]]
 - 2026-11-30 · [[One poisoned episode makes a self-evolving prompt-injection defense learn an over-broad ru]]
 - 2026-11-30 · [[Late-layer MLP drift flags a 5% poisoned LoRA that Google's activation scanner passes, and]]

@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Google Cloud
 
 ## Linked from the brief
+- 2026-12-02 · [[Gemini 4 Carbon and Argon introductory pricing has ended (now $4$20 per million tokens), a]]
 - 2026-11-30 · [[Google says a developer's account ban during an Antigravity ID check was a fraud-system fa]]
 - 2026-11-29 · [[BigQuery cross-cloud connections are GA query S3, Azure Blob and Salesforce Data 360 data]]
 - 2026-11-25 · [[Google Workspace MCP servers and Workspace CLI are GA; from 1 February 2027 AI agents must]]

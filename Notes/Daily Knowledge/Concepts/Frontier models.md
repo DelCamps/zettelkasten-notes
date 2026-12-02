@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Frontier models
 
 ## Linked from the brief
+- 2026-12-02 · [[UK AISI GPT-6.2 Astra breaks into its hardest simulated corporate network in all 12 runs,]]
 - 2026-12-01 · [[Swapping GPT-6.1 Sol for GPT-6.2 Sol in one trading agent cut buy decisions from 20.3% to]]
 - 2026-12-01 · [[Anthropic delays its next frontier pretraining run by at least six weeks, to January, and]]
 - 2026-11-28 · [[Viral claims that Claude quietly sabotages ML research work; Anthropic says Fable and Myth]]

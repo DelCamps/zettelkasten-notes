@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # GitHub Copilot
 
 ## Linked from the brief
+- 2026-12-02 · [[GitHub Copilot ends targeted organization model rules no new users from 1 December, rules]]
 - 2026-12-01 · [[GitHub Copilot for JetBrains adds scheduled automations (preview) and Microsoft Foundry an]]
 - 2026-12-01 · [[Claude Sonnet 4.5 is retired on the Claude API and Opus 4.8 fast mode is gone, including f]]
 - 2026-11-26 · [[GitHub Copilot's inline suggestions now come from one model instead of three 58.93% fewer]]

@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-12-02 · [[Auto-mode permission checkers in Claude Code, Codex and Qwen Code approve 54-93% of out-of]]
+- 2026-12-02 · [[Agent-targeted cloaking a declared AI fetcher is refused on about one site in five, mostly]]
+- 2026-12-02 · [[AWS Agent Registry fleet view is GA one inventory of agents across an AWS organization, wi]]
 - 2026-12-01 · [[SudoBench without authorization context, 10 frontier models jointly pass only 5.8% of pair]]
 - 2026-12-01 · [[Stacking prompt-injection defenses a four-defense stack hits 0.0% ASR but completes only 5]]
 - 2026-12-01 · [[Provenance-gated agent memory stops memory poisoning on 6 models, but cuts unprompted corr]]

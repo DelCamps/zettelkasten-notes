@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Coding agents
 
 ## Linked from the brief
+- 2026-12-02 · [[Model or scaffold Where coding-agent leaderboards cross, the model explains 81-91% of abil]]
+- 2026-12-02 · [[Claude Code 2.1.334 adds folder-level REVIEW.md for code-review, model search in model and]]
+- 2026-12-02 · [[Auto-mode permission checkers in Claude Code, Codex and Qwen Code approve 54-93% of out-of]]
 - 2026-12-01 · [[GitHub Copilot for JetBrains adds scheduled automations (preview) and Microsoft Foundry an]]
 - 2026-12-01 · [[Claude Code 2.1.333 makes code-review follow a repo's REVIEW.md, lets Claude stop one work]]
 - 2026-12-01 · [[AWS Quick can now start and steer Kiro coding sessions, and each $20-a-month Kiro seat add]]

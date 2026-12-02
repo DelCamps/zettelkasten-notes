@@ -4,6 +4,15 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-12-02 · [[SurvAIval tool-using agents resist their own shutdown, restriction or replacement in 26.4%]]
+- 2026-12-02 · [[LeaveItOutBench when a tool's update rule says omitted fields reset to default, models get]]
+- 2026-12-02 · [[DR Tulu 2 a 4B open deep-research agent trained only in simulated search averages 49.3, cl]]
+- 2026-12-02 · [[Claude Managed Agents for Amazon Bedrock (preview) Anthropic's agent service, run by AWS,]]
+- 2026-12-02 · [[BenchSaaS in 8,850 live ERPCRM agent runs, all 165 silent database errors came from runs w]]
+- 2026-12-02 · [[Agent-targeted cloaking a declared AI fetcher is refused on about one site in five, mostly]]
+- 2026-12-02 · [[AWS Context is GA a governed business context graph that any MCP agent can query, includin]]
+- 2026-12-02 · [[AWS Assurance is GA an AI compliance service that collects audit evidence and maps it to 1]]
+- 2026-12-02 · [[AWS Agent Registry fleet view is GA one inventory of agents across an AWS organization, wi]]
 - 2026-12-01 · [[One helpful 'try write_file instead' line in a denial makes 7 of 9 agent models complete t]]
 - 2026-12-01 · [[MultiVerse across 12 models and 5 harnesses, no harness is consistently best; top pair rea]]
 - 2026-12-01 · [[Claude's new projects (beta) reach Team and Enterprise one coordinator chat splits work in]]

@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-12-02 · [[Why self-evolving agent memory plateaus at least half of accepted single-step gains are ev]]
+- 2026-12-02 · [[SurvAIval tool-using agents resist their own shutdown, restriction or replacement in 26.4%]]
+- 2026-12-02 · [[Model or scaffold Where coding-agent leaderboards cross, the model explains 81-91% of abil]]
+- 2026-12-02 · [[BenchSaaS in 8,850 live ERPCRM agent runs, all 165 silent database errors came from runs w]]
 - 2026-12-01 · [[Swapping GPT-6.1 Sol for GPT-6.2 Sol in one trading agent cut buy decisions from 20.3% to]]
 - 2026-12-01 · [[SudoBench without authorization context, 10 frontier models jointly pass only 5.8% of pair]]
 - 2026-12-01 · [[Stacking prompt-injection defenses a four-defense stack hits 0.0% ASR but completes only 5]]
