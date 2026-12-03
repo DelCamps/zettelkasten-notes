@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Model releases and pricing
 
 ## Linked from the brief
+- 2026-12-03 · [[Google releases Gemini 4 Live for real-time voice agents 2,000+ voices, 131,072-token inpu]]
 - 2026-12-02 · [[Gemini 4 Carbon and Argon introductory pricing has ended (now $4$20 per million tokens), a]]
 - 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
 - 2026-12-01 · [[Claude Sonnet 4.5 is retired on the Claude API and Opus 4.8 fast mode is gone, including f]]

@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # AWS
 
 ## Linked from the brief
+- 2026-12-03 · [[Claude runs on-premises for the first time AWS AI Factories bring Opus, Sonnet, Haiku and]]
+- 2026-12-03 · [[AWS AI cost governance a free dashboard and budgets for Bedrock, Quick and Kiro spend, dow]]
 - 2026-12-02 · [[Claude Managed Agents for Amazon Bedrock (preview) Anthropic's agent service, run by AWS,]]
 - 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
 - 2026-12-02 · [[Amazon Bedrock Gateway and smart routing (gated preview) per-user model access, dollar lim]]

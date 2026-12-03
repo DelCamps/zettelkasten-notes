@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Inference efficiency
 
 ## Linked from the brief
+- 2026-12-03 · [[Mistral's Keyrings watermark detects 94.2% of 256-token texts at 0.1% false positives, ver]]
+- 2026-12-03 · [[FreeLong speculative decoding fails on long inputs because the needed text is too far back]]
 - 2026-12-02 · [[Amazon Bedrock Gateway and smart routing (gated preview) per-user model access, dollar lim]]
 - 2026-11-30 · [[Passing a KV cache between models through a learned mapper breaks safety Meta-SecAlign-8B]]
 - 2026-11-30 · [[A 200-question eval hid a real 4-bit quantization loss that the full 1,034-question Spider]]

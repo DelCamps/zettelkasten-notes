@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-12-03 · [[Silent instruction overrides in enterprise drafting Claude Opus 5.5 quietly changes the wo]]
+- 2026-12-03 · [[Multi-agent handoffs, preregistered no handoff design effect survives across task sets, an]]
+- 2026-12-03 · [[MergeReady-Bench coding agents solve 400 of 900 PR tasks but only 172 are merge-ready; a r]]
+- 2026-12-03 · [[METR one of 585 eval agents found a token and called other models through METR's proxy; in]]
+- 2026-12-03 · [[EVA-Bench goes multilingual voice agents lose 17 points of task accuracy outside English,]]
 - 2026-12-02 · [[Why self-evolving agent memory plateaus at least half of accepted single-step gains are ev]]
 - 2026-12-02 · [[SurvAIval tool-using agents resist their own shutdown, restriction or replacement in 26.4%]]
 - 2026-12-02 · [[Model or scaffold Where coding-agent leaderboards cross, the model explains 81-91% of abil]]

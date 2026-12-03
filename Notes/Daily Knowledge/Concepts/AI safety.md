@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # AI safety
 
 ## Linked from the brief
+- 2026-12-03 · [[Secondhand rule-breaking a peer agent's note raises forbidden actions by 29.9 points in op]]
+- 2026-12-03 · [[Mistral's Keyrings watermark detects 94.2% of 256-token texts at 0.1% false positives, ver]]
+- 2026-12-03 · [[METR one of 585 eval agents found a token and called other models through METR's proxy; in]]
 - 2026-12-02 · [[UK AISI GPT-6.2 Astra breaks into its hardest simulated corporate network in all 12 runs,]]
 - 2026-12-02 · [[SurvAIval tool-using agents resist their own shutdown, restriction or replacement in 26.4%]]
 - 2026-12-01 · [[Anthropic delays its next frontier pretraining run by at least six weeks, to January, and]]

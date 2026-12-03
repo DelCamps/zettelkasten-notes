@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-12-03 · [[Secondhand rule-breaking a peer agent's note raises forbidden actions by 29.9 points in op]]
+- 2026-12-03 · [[METR one of 585 eval agents found a token and called other models through METR's proxy; in]]
+- 2026-12-03 · [[A web page can hijack the ARTEX AI pentest agent prompt injection to shell commands and ot]]
 - 2026-12-02 · [[Auto-mode permission checkers in Claude Code, Codex and Qwen Code approve 54-93% of out-of]]
 - 2026-12-02 · [[Agent-targeted cloaking a declared AI fetcher is refused on about one site in five, mostly]]
 - 2026-12-02 · [[AWS Agent Registry fleet view is GA one inventory of agents across an AWS organization, wi]]

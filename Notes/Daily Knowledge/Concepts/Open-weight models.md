@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Open-weight models
 
 ## Linked from the brief
+- 2026-12-03 · [[FreeLong speculative decoding fails on long inputs because the needed text is too far back]]
+- 2026-12-03 · [[Ai2's open MolmoWeb 2 27B web agent reaches 75.3% on Online-Mind2Web after RL on live webs]]
 - 2026-12-02 · [[DR Tulu 2 a 4B open deep-research agent trained only in simulated search averages 49.3, cl]]
 - 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
 - 2026-12-01 · [[IBM Granite Embedding Vision R2 OCR-free page retrieval at 35.3 pagess, fastest against 20]]

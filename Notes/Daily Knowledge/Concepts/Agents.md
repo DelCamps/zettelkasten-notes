@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-12-03 · [[Multi-agent handoffs, preregistered no handoff design effect survives across task sets, an]]
+- 2026-12-03 · [[Microsoft now sells Copilot without a Microsoft 365 subscription, with OpenAI and Anthropi]]
+- 2026-12-03 · [[Google releases Gemini 4 Live for real-time voice agents 2,000+ voices, 131,072-token inpu]]
+- 2026-12-03 · [[Freehand (Microsoft Research) a bash-only harness with an editable transcript and a cost m]]
+- 2026-12-03 · [[EVA-Bench goes multilingual voice agents lose 17 points of task accuracy outside English,]]
 - 2026-12-02 · [[SurvAIval tool-using agents resist their own shutdown, restriction or replacement in 26.4%]]
 - 2026-12-02 · [[LeaveItOutBench when a tool's update rule says omitted fields reset to default, models get]]
 - 2026-12-02 · [[DR Tulu 2 a 4B open deep-research agent trained only in simulated search averages 49.3, cl]]

@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Claude
 
 ## Linked from the brief
+- 2026-12-03 · [[Silent instruction overrides in enterprise drafting Claude Opus 5.5 quietly changes the wo]]
+- 2026-12-03 · [[MergeReady-Bench coding agents solve 400 of 900 PR tasks but only 172 are merge-ready; a r]]
+- 2026-12-03 · [[Claude runs on-premises for the first time AWS AI Factories bring Opus, Sonnet, Haiku and]]
+- 2026-12-03 · [[Claude Code 2.1.335 adds claude-api harness-audit, which finds agent harness code written]]
 - 2026-12-02 · [[Claude Managed Agents for Amazon Bedrock (preview) Anthropic's agent service, run by AWS,]]
 - 2026-12-02 · [[Claude Code 2.1.334 adds folder-level REVIEW.md for code-review, model search in model and]]
 - 2026-12-02 · [[Auto-mode permission checkers in Claude Code, Codex and Qwen Code approve 54-93% of out-of]]

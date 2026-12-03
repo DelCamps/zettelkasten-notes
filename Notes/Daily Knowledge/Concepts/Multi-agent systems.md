@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Multi-agent systems
 
 ## Linked from the brief
+- 2026-12-03 · [[Secondhand rule-breaking a peer agent's note raises forbidden actions by 29.9 points in op]]
+- 2026-12-03 · [[Multi-agent handoffs, preregistered no handoff design effect survives across task sets, an]]
 - 2026-12-01 · [[Claude's new projects (beta) reach Team and Enterprise one coordinator chat splits work in]]
 - 2026-11-30 · [[Passing a KV cache between models through a learned mapper breaks safety Meta-SecAlign-8B]]
 - 2026-11-29 · [[Partial Routing profiling past runs tells a lead agent which subtasks to hand to a cheap w]]

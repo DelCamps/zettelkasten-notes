@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Frontier models
 
 ## Linked from the brief
+- 2026-12-03 · [[Silent instruction overrides in enterprise drafting Claude Opus 5.5 quietly changes the wo]]
 - 2026-12-02 · [[UK AISI GPT-6.2 Astra breaks into its hardest simulated corporate network in all 12 runs,]]
 - 2026-12-01 · [[Swapping GPT-6.1 Sol for GPT-6.2 Sol in one trading agent cut buy decisions from 20.3% to]]
 - 2026-12-01 · [[Anthropic delays its next frontier pretraining run by at least six weeks, to January, and]]
