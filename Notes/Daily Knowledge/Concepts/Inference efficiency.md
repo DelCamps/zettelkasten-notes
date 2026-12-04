@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Inference efficiency
 
 ## Linked from the brief
+- 2026-12-04 · [[Speculative decoding under load (Qwen3-8B, one A100, 82 vLLM runs) EAGLE-3 doubles speed f]]
+- 2026-12-04 · [[HarnessTax (UC Berkeley) same model, same success, but Claude Code costs 2.1x as much as t]]
+- 2026-12-04 · [[Gemini API previews mid-conversation system instructions and tool swaps that keep earlier]]
 - 2026-12-03 · [[Mistral's Keyrings watermark detects 94.2% of 256-token texts at 0.1% false positives, ver]]
 - 2026-12-03 · [[FreeLong speculative decoding fails on long inputs because the needed text is too far back]]
 - 2026-12-02 · [[Amazon Bedrock Gateway and smart routing (gated preview) per-user model access, dollar lim]]

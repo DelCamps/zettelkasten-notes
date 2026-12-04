@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Claude
 
 ## Linked from the brief
+- 2026-12-04 · [[HarnessTax (UC Berkeley) same model, same success, but Claude Code costs 2.1x as much as t]]
+- 2026-12-04 · [[Claude Code 2.1.336 lets Enterprise Admin Console organizations push hooks and set gateway]]
+- 2026-12-04 · [[Anthropic's Terraform provider (beta) manages Claude workspaces, service accounts and Mana]]
 - 2026-12-03 · [[Silent instruction overrides in enterprise drafting Claude Opus 5.5 quietly changes the wo]]
 - 2026-12-03 · [[MergeReady-Bench coding agents solve 400 of 900 PR tasks but only 172 are merge-ready; a r]]
 - 2026-12-03 · [[Claude runs on-premises for the first time AWS AI Factories bring Opus, Sonnet, Haiku and]]

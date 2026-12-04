@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Microsoft 365 Copilot
 
 ## Linked from the brief
+- 2026-12-04 · [[Teams HTML widgets (public preview) agents can show interactive views in a chat, built on]]
 - 2026-12-03 · [[Microsoft now sells Copilot without a Microsoft 365 subscription, with OpenAI and Anthropi]]
 - 2026-11-27 · [[Copilot UX components now work in Copilot Cowork and plain Copilot chat as plugins custom]]
 - 2026-11-25 · [[Copilot in Excel gets accounting skills (Frontier) reconciliations, journal entries and va]]

@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # AWS
 
 ## Linked from the brief
+- 2026-12-04 · [[AWS Continuum continuous penetration testing and threat modeling are GA, at $50 per task-h]]
 - 2026-12-03 · [[Claude runs on-premises for the first time AWS AI Factories bring Opus, Sonnet, Haiku and]]
 - 2026-12-03 · [[AWS AI cost governance a free dashboard and budgets for Bedrock, Quick and Kiro spend, dow]]
 - 2026-12-02 · [[Claude Managed Agents for Amazon Bedrock (preview) Anthropic's agent service, run by AWS,]]

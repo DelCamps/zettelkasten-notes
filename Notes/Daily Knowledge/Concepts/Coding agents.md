@@ -4,6 +4,12 @@ Tags: #concept #daily-knowledge
 # Coding agents
 
 ## Linked from the brief
+- 2026-12-04 · [[VeilPRBench 16 AI code-review workflows block only 25.0% of PRs that genuinely fix a real]]
+- 2026-12-04 · [[HarnessTax (UC Berkeley) same model, same success, but Claude Code costs 2.1x as much as t]]
+- 2026-12-04 · [[GitHub Copilot adds 17 connectors in public preview, including Azure DevOps, Trello, Cypre]]
+- 2026-12-04 · [[Coding agents write too much code; one 'minimal change' system-prompt sentence cuts patch]]
+- 2026-12-04 · [[Code Mode rarely batches 71.3% of Codex exec calls that use a tool run just one, across 10]]
+- 2026-12-04 · [[Claude Code 2.1.336 lets Enterprise Admin Console organizations push hooks and set gateway]]
 - 2026-12-03 · [[MergeReady-Bench coding agents solve 400 of 900 PR tasks but only 172 are merge-ready; a r]]
 - 2026-12-03 · [[Freehand (Microsoft Research) a bash-only harness with an editable transcript and a cost m]]
 - 2026-12-03 · [[Claude Code 2.1.335 adds claude-api harness-audit, which finds agent harness code written]]

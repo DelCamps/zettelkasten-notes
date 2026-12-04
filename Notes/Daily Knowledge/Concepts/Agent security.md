@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-12-04 · [[Perplexity details an autonomous AI attack aimed at Bedrock credentials one prompt spawned]]
+- 2026-12-04 · [[OverReach (two MCP gateways, four seeded backends) a call the gateway permits can still re]]
 - 2026-12-03 · [[Secondhand rule-breaking a peer agent's note raises forbidden actions by 29.9 points in op]]
 - 2026-12-03 · [[METR one of 585 eval agents found a token and called other models through METR's proxy; in]]
 - 2026-12-03 · [[A web page can hijack the ARTEX AI pentest agent prompt injection to shell commands and ot]]

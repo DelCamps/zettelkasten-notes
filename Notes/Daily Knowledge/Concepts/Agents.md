@@ -4,6 +4,13 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-12-04 · [[Teams HTML widgets (public preview) agents can show interactive views in a chat, built on]]
+- 2026-12-04 · [[OpenAI turns on dots by default in ChatGPT Enterprise, free until 13 January, and adds Sal]]
+- 2026-12-04 · [[ORGWorld across 18 models, only Claude Fable 5.2 (69.6%) and Gemini 4 Carbon (55.4%) compl]]
+- 2026-12-04 · [[GitHub Copilot server-to-server authentication is GA Copilot SDK services and agents run o]]
+- 2026-12-04 · [[Gemini API previews mid-conversation system instructions and tool swaps that keep earlier]]
+- 2026-12-04 · [[Code Mode rarely batches 71.3% of Codex exec calls that use a tool run just one, across 10]]
+- 2026-12-04 · [[Anthropic's Terraform provider (beta) manages Claude workspaces, service accounts and Mana]]
 - 2026-12-03 · [[Multi-agent handoffs, preregistered no handoff design effect survives across task sets, an]]
 - 2026-12-03 · [[Microsoft now sells Copilot without a Microsoft 365 subscription, with OpenAI and Anthropi]]
 - 2026-12-03 · [[Google releases Gemini 4 Live for real-time voice agents 2,000+ voices, 131,072-token inpu]]

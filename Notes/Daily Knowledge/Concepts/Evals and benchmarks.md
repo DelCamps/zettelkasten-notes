@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-12-04 · [[VeilPRBench 16 AI code-review workflows block only 25.0% of PRs that genuinely fix a real]]
+- 2026-12-04 · [[ORGWorld across 18 models, only Claude Fable 5.2 (69.6%) and Gemini 4 Carbon (55.4%) compl]]
+- 2026-12-04 · [[Coding agents write too much code; one 'minimal change' system-prompt sentence cuts patch]]
 - 2026-12-03 · [[Silent instruction overrides in enterprise drafting Claude Opus 5.5 quietly changes the wo]]
 - 2026-12-03 · [[Multi-agent handoffs, preregistered no handoff design effect survives across task sets, an]]
 - 2026-12-03 · [[MergeReady-Bench coding agents solve 400 of 900 PR tasks but only 172 are merge-ready; a r]]

@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Model releases and pricing
 
 ## Linked from the brief
+- 2026-12-04 · [[Qwen4-35B-A3B an Apache-2.0 multimodal MoE with about 3B active parameters and a 1M-token]]
+- 2026-12-04 · [[Ai2's open Molmo 3 adds 3D grounding 83.0 on Depth-Eval vs 62.0 for Gemini 4 Argon, and a]]
 - 2026-12-03 · [[Google releases Gemini 4 Live for real-time voice agents 2,000+ voices, 131,072-token inpu]]
 - 2026-12-02 · [[Gemini 4 Carbon and Argon introductory pricing has ended (now $4$20 per million tokens), a]]
 - 2026-12-02 · [[Amazon releases Ergo-1.0, an open-weight 1.1T-parameter coding and agent model, at $1$3 pe]]
