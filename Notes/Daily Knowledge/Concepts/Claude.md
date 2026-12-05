@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Claude
 
 ## Linked from the brief
+- 2026-12-05 · [[TPR-Bench Codex and DeepSeek agents act on 96-100% of users' false claims about the code;]]
+- 2026-12-05 · [[Claude Enterprise now blocks files and email by Microsoft Purview sensitivity label in its]]
+- 2026-12-05 · [[Claude Code 2.1.337 runs skills in the background, installs plugins straight from a git ad]]
+- 2026-12-05 · [[Anthropic decoy 'honeytoken' refusal strings stopped 93% of 1,294 replayed sandbox escapes]]
 - 2026-12-04 · [[HarnessTax (UC Berkeley) same model, same success, but Claude Code costs 2.1x as much as t]]
 - 2026-12-04 · [[Claude Code 2.1.336 lets Enterprise Admin Console organizations push hooks and set gateway]]
 - 2026-12-04 · [[Anthropic's Terraform provider (beta) manages Claude workspaces, service accounts and Mana]]

@@ -4,6 +4,9 @@ Tags: #concept #daily-knowledge
 # AI safety
 
 ## Linked from the brief
+- 2026-12-05 · [[UK AISI monitorability is eroding; GPT-6 Astra solves 40-minute math without visible reaso]]
+- 2026-12-05 · [[OpenAI explains how it measures alignment static evals, replaying production chats on new]]
+- 2026-12-05 · [[Anthropic decoy 'honeytoken' refusal strings stopped 93% of 1,294 replayed sandbox escapes]]
 - 2026-12-03 · [[Secondhand rule-breaking a peer agent's note raises forbidden actions by 29.9 points in op]]
 - 2026-12-03 · [[Mistral's Keyrings watermark detects 94.2% of 256-token texts at 0.1% false positives, ver]]
 - 2026-12-03 · [[METR one of 585 eval agents found a token and called other models through METR's proxy; in]]

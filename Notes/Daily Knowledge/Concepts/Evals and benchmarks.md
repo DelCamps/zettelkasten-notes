@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Evals and benchmarks
 
 ## Linked from the brief
+- 2026-12-05 · [[TPR-Bench Codex and DeepSeek agents act on 96-100% of users' false claims about the code;]]
+- 2026-12-05 · [[OpenAI explains how it measures alignment static evals, replaying production chats on new]]
+- 2026-12-05 · [[Green CI, swallowed errors asked to clear a lint warning, coding agents kept a documented]]
+- 2026-12-05 · [[Audit of 198 jailbreak and prompt-injection defense papers most test only static attacks,]]
 - 2026-12-04 · [[VeilPRBench 16 AI code-review workflows block only 25.0% of PRs that genuinely fix a real]]
 - 2026-12-04 · [[ORGWorld across 18 models, only Claude Fable 5.2 (69.6%) and Gemini 4 Carbon (55.4%) compl]]
 - 2026-12-04 · [[Coding agents write too much code; one 'minimal change' system-prompt sentence cuts patch]]

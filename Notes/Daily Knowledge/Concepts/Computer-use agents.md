@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Computer-use agents
 
 ## Linked from the brief
+- 2026-12-05 · [[GitHub Copilot in VS Code (November releases) Browser Use preview drives your own Chrome o]]
 - 2026-12-03 · [[Freehand (Microsoft Research) a bash-only harness with an editable transcript and a cost m]]
 - 2026-12-03 · [[Ai2's open MolmoWeb 2 27B web agent reaches 75.3% on Online-Mind2Web after RL on live webs]]
 - 2026-12-01 · [[Harness Tax swapping the harness drops Kimi K3 from 87.66% to 32.72% on OSWorld tasks whil]]

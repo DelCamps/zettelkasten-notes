@@ -4,6 +4,10 @@ Tags: #concept #daily-knowledge
 # Agents
 
 ## Linked from the brief
+- 2026-12-05 · [[PrismGuard a 4B tool-call guard that scores typed safety questions with zero decoded token]]
+- 2026-12-05 · [[KV-cache eviction can delete an agent's tool docs at a 18 budget four of seven policies ke]]
+- 2026-12-05 · [[Agent 365 starts showing runs, tool calls and errors for Bedrock, Vertex AI and Claude Man]]
+- 2026-12-05 · [[AWS IAM gives each AI agent its own verifiable, SPIFFE-compliant identity, visible in poli]]
 - 2026-12-04 · [[Teams HTML widgets (public preview) agents can show interactive views in a chat, built on]]
 - 2026-12-04 · [[OpenAI turns on dots by default in ChatGPT Enterprise, free until 13 January, and adds Sal]]
 - 2026-12-04 · [[ORGWorld across 18 models, only Claude Fable 5.2 (69.6%) and Gemini 4 Carbon (55.4%) compl]]

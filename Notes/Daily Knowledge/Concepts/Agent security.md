@@ -4,6 +4,13 @@ Tags: #concept #daily-knowledge
 # Agent security
 
 ## Linked from the brief
+- 2026-12-05 · [[PrismGuard a 4B tool-call guard that scores typed safety questions with zero decoded token]]
+- 2026-12-05 · [[OpenAI explains how it measures alignment static evals, replaying production chats on new]]
+- 2026-12-05 · [[Claude Enterprise now blocks files and email by Microsoft Purview sensitivity label in its]]
+- 2026-12-05 · [[Audit of 198 jailbreak and prompt-injection defense papers most test only static attacks,]]
+- 2026-12-05 · [[Anthropic decoy 'honeytoken' refusal strings stopped 93% of 1,294 replayed sandbox escapes]]
+- 2026-12-05 · [[Agent 365 starts showing runs, tool calls and errors for Bedrock, Vertex AI and Claude Man]]
+- 2026-12-05 · [[AWS IAM gives each AI agent its own verifiable, SPIFFE-compliant identity, visible in poli]]
 - 2026-12-04 · [[Perplexity details an autonomous AI attack aimed at Bedrock credentials one prompt spawned]]
 - 2026-12-04 · [[OverReach (two MCP gateways, four seeded backends) a call the gateway permits can still re]]
 - 2026-12-03 · [[Secondhand rule-breaking a peer agent's note raises forbidden actions by 29.9 points in op]]

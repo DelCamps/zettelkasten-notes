@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Open-weight models
 
 ## Linked from the brief
+- 2026-12-05 · [[KV-cache eviction can delete an agent's tool docs at a 18 budget four of seven policies ke]]
 - 2026-12-04 · [[Speculative decoding under load (Qwen3-8B, one A100, 82 vLLM runs) EAGLE-3 doubles speed f]]
 - 2026-12-04 · [[Qwen4-35B-A3B an Apache-2.0 multimodal MoE with about 3B active parameters and a 1M-token]]
 - 2026-12-04 · [[Ai2's open Molmo 3 adds 3D grounding 83.0 on Depth-Eval vs 62.0 for Gemini 4 Argon, and a]]

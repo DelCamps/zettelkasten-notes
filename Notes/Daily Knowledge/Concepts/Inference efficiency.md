@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Inference efficiency
 
 ## Linked from the brief
+- 2026-12-05 · [[KV-cache eviction can delete an agent's tool docs at a 18 budget four of seven policies ke]]
+- 2026-12-05 · [[Gemini 4 implicit cache now keeps evicted prefixes on SSD for up to 12 hours, still at a 9]]
 - 2026-12-04 · [[Speculative decoding under load (Qwen3-8B, one A100, 82 vLLM runs) EAGLE-3 doubles speed f]]
 - 2026-12-04 · [[HarnessTax (UC Berkeley) same model, same success, but Claude Code costs 2.1x as much as t]]
 - 2026-12-04 · [[Gemini API previews mid-conversation system instructions and tool swaps that keep earlier]]

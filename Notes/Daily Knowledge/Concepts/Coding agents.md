@@ -4,6 +4,11 @@ Tags: #concept #daily-knowledge
 # Coding agents
 
 ## Linked from the brief
+- 2026-12-05 · [[TPR-Bench Codex and DeepSeek agents act on 96-100% of users' false claims about the code;]]
+- 2026-12-05 · [[Green CI, swallowed errors asked to clear a lint warning, coding agents kept a documented]]
+- 2026-12-05 · [[GitHub Copilot in VS Code (November releases) Browser Use preview drives your own Chrome o]]
+- 2026-12-05 · [[GitHub Copilot code review flags vulnerable and non-compliant dependencies in the PR that]]
+- 2026-12-05 · [[Claude Code 2.1.337 runs skills in the background, installs plugins straight from a git ad]]
 - 2026-12-04 · [[VeilPRBench 16 AI code-review workflows block only 25.0% of PRs that genuinely fix a real]]
 - 2026-12-04 · [[HarnessTax (UC Berkeley) same model, same success, but Claude Code costs 2.1x as much as t]]
 - 2026-12-04 · [[GitHub Copilot adds 17 connectors in public preview, including Azure DevOps, Trello, Cypre]]

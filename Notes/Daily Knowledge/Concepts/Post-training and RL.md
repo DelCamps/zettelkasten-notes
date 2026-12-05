@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # Post-training and RL
 
 ## Linked from the brief
+- 2026-12-05 · [[Google's commitment tuning one knob between SFT and RL lets small models learn QA from ans]]
 - 2026-12-03 · [[Ai2's open MolmoWeb 2 27B web agent reaches 75.3% on Online-Mind2Web after RL on live webs]]
 - 2026-12-02 · [[DR Tulu 2 a 4B open deep-research agent trained only in simulated search averages 49.3, cl]]
 - 2026-11-30 · [[Late-layer MLP drift flags a 5% poisoned LoRA that Google's activation scanner passes, and]]

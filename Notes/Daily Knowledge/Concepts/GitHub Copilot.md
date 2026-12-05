@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # GitHub Copilot
 
 ## Linked from the brief
+- 2026-12-05 · [[GitHub Copilot in VS Code (November releases) Browser Use preview drives your own Chrome o]]
+- 2026-12-05 · [[GitHub Copilot code review flags vulnerable and non-compliant dependencies in the PR that]]
 - 2026-12-04 · [[GitHub Copilot server-to-server authentication is GA Copilot SDK services and agents run o]]
 - 2026-12-04 · [[GitHub Copilot adds 17 connectors in public preview, including Azure DevOps, Trello, Cypre]]
 - 2026-12-02 · [[GitHub Copilot ends targeted organization model rules no new users from 1 December, rules]]

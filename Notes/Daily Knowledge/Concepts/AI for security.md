@@ -4,6 +4,7 @@ Tags: #concept #daily-knowledge
 # AI for security
 
 ## Linked from the brief
+- 2026-12-05 · [[GitHub Copilot code review flags vulnerable and non-compliant dependencies in the PR that]]
 - 2026-12-04 · [[VeilPRBench 16 AI code-review workflows block only 25.0% of PRs that genuinely fix a real]]
 - 2026-12-04 · [[Perplexity details an autonomous AI attack aimed at Bedrock credentials one prompt spawned]]
 - 2026-12-04 · [[AWS Continuum continuous penetration testing and threat modeling are GA, at $50 per task-h]]

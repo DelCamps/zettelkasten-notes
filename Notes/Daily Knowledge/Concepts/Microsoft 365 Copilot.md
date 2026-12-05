@@ -4,6 +4,8 @@ Tags: #concept #daily-knowledge
 # Microsoft 365 Copilot
 
 ## Linked from the brief
+- 2026-12-05 · [[Claude Enterprise now blocks files and email by Microsoft Purview sensitivity label in its]]
+- 2026-12-05 · [[Agent 365 starts showing runs, tool calls and errors for Bedrock, Vertex AI and Claude Man]]
 - 2026-12-04 · [[Teams HTML widgets (public preview) agents can show interactive views in a chat, built on]]
 - 2026-12-03 · [[Microsoft now sells Copilot without a Microsoft 365 subscription, with OpenAI and Anthropi]]
 - 2026-11-27 · [[Copilot UX components now work in Copilot Cowork and plain Copilot chat as plugins custom]]
